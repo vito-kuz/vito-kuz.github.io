@@ -70,3 +70,7 @@ Plain HTML and CSS, no frameworks and no build step. GitHub Pages serves `index.
 - Clark College Catalog 2026-2027: [Engineering](https://catalog.clark.edu/course-descriptions/engr/) (Statics, Dynamics, Mechanics of Materials, Field Survey I, Basic AutoCAD, Basic SolidWorks, Engineering Sketching and Visualization), [Physics](https://catalog.clark.edu/course-descriptions/phys/), [Mathematics](https://catalog.clark.edu/course-descriptions/math/), [Chemistry](https://catalog.clark.edu/course-descriptions/chem/), [English](https://catalog.clark.edu/course-descriptions/engl/) (Technical Writing), [Communication Studies](https://catalog.clark.edu/course-descriptions/cmst/) (Public Speaking)
 - PSU Bulletin 2026-2027: [MTH 261](https://pdx.smartcatalogiq.com/en/2026-2027/bulletin/courses/mth-mathematical-sciences/200/mth-261), [USP 300U](https://pdx.smartcatalogiq.com/en/2026-2027/bulletin/courses/usp-urban-studies-planning/300/usp-300u)
 
+
+## Update 2026-12-05
+
+Resume brought in line with the private master (`vito-workbench/career/resumes/resume-public.md`): OSHA-10 Construction now **completed** (Nov 2026), painting apprentice start **May 2021**, and church role worded as "Youth and Worship Leader; helps co-direct the Youth Choir". `resume.pdf` rebuilt from `resume-public.md`. **No GPAs on this site** (Vito's decision, Dec 5): applications carry the full resume.

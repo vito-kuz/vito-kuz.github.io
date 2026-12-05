@@ -28,7 +28,7 @@ Civil engineering student seeking an internship or co-op to apply hands-on const
 
 - Performed interior remodel work, including flooring installation, demolition and painting, on residential and commercial properties, solo or as part of a crew.
 
-**Painting Apprentice** — River City Painting LLC, Clackamas, OR | 2021 – Aug 2022
+**Painting Apprentice** — River City Painting LLC, Clackamas, OR | May 2021 – Aug 2022
 
 - Prepped and painted residential and commercial surfaces across multiple counties, following strict safety protocols around hazardous chemicals and materials.
 
@@ -44,9 +44,9 @@ Civil engineering student seeking an internship or co-op to apply hands-on const
 
 ## LEADERSHIP
 
-**Youth Choir Co-Director; Youth and Worship Leader** — Church of Christ the Savior, Vancouver, WA | Sep 2019 – present
+**Youth and Worship Leader; helps co-direct the Youth Choir (since May 2026)** — Church of Christ the Savior, Vancouver, WA | Sep 2019 – present
 
-- Co-direct the youth choir (since May 2026), help lead weekly youth programming, and serve on five rotating worship groups scheduled through Planning Center.
+- Help co-direct the youth choir (since May 2026), help lead weekly youth programming, and serve on five rotating worship groups scheduled through Planning Center.
 - Designed an inventory-and-sign-out system for group equipment storage, iterating the design to fit real space and reusability constraints.
 - Consolidated 40+ pages of disorganized meeting notes into one clear reference document; maintain the choir's cross-referenced sheet-music archive and Excel song-list workbook.
 
@@ -58,9 +58,9 @@ Civil engineering student seeking an internship or co-op to apply hands-on const
 
 ## CERTIFICATIONS AND SKILLS
 
-**Safety:** OSHA-approved S/P2 (automotive service safety, above-ground lifts, pollution prevention); confined spaces; electrical shock and contact release; bloodborne pathogens; BLS CPR/AED and first aid; OSHA-10 Construction (expected November 2026)
+**Safety:** OSHA-approved S/P2 (automotive service safety, above-ground lifts, pollution prevention); confined spaces; electrical shock and contact release; bloodborne pathogens; BLS CPR/AED and first aid; OSHA-10 Construction (completed November 2026)
 
-**Technical:** ASE entry-level certifications, 6 areas (earned 2021–22); AutoCAD and SolidWorks (intro courses); Civil 3D (basic exposure); Microsoft Excel, Word, PowerPoint; Google Sheets; Planning Center (church scheduling software)
+**Technical:** ASE entry-level certifications, 6 areas (earned 2021–22); AutoCAD and SolidWorks (intro courses); Civil 3D (beginner); Microsoft Excel, Word, PowerPoint; Google Sheets; Planning Center (church scheduling software)
 
 **Languages:** English and Russian (native); Ukrainian (fluent); Washington State Seal of Biliteracy (Russian)
 
