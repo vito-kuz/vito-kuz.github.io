@@ -74,3 +74,15 @@ Plain HTML and CSS, no frameworks and no build step. GitHub Pages serves `index.
 ## Update 2026-12-05
 
 Resume brought in line with the private master (`vito-workbench/career/resumes/resume-public.md`): OSHA-10 Construction now **completed** (Nov 2026), painting apprentice start **May 2021**, and church role worded as "Youth and Worship Leader; helps co-direct the Youth Choir". `resume.pdf` rebuilt from `resume-public.md`. **No GPAs on this site** (Vito's decision, Dec 5): applications carry the full resume.
+
+## Update 2026-12-24
+
+Site text, `resume-public.md` and `resume.pdf` brought in line with the current resumes, all approved by Vito:
+
+- Junior standing (was sophomore); the three Fall 2026 classes are finished; Winter 2027 classes added to the resume.
+- OSHA-10 Construction completed December 2026 (was November).
+- Expired CPR/AED, first aid and bloodborne pathogens training removed; S/P2 and ASE marked expired.
+- JDI is in Vancouver, WA and was residential only; Ford wording is now "assisted technicians with".
+- "About 118 credits transferred" removed; Mechanics of Materials, Excel class and survey equipment added to the resume.
+
+Still no GPAs on this site.
