@@ -38,9 +38,9 @@ Civil engineering student seeking an internship or co-op to apply hands-on const
 
 - Assisted technicians with diagnosing and repairing customer vehicles, including electrical and electronic systems; helped with general, emissions and safety inspections to state standards and kept accurate service records.
 
-**Small-Engine Repair and Contract Painting** — Self-employed, seasonal | Summers, 2022 – present
+**Small-Engine Repair and Contract Painting** — Self-employed, seasonal | Summers, 2021 – present
 
-- Side work, mostly summers between school terms: diagnose and repair small engines and lawn equipment, managing parts sourcing and customer communication; contract painting with a family member (May 2023 – present, mostly occasional jobs).
+- Side work, mostly summers between school terms: pick up broken lawnmowers, diagnose and repair them, and resell them; contract painting with a family member (May 2023 – present, mostly occasional jobs).
 
 ## LEADERSHIP
 

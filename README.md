@@ -86,3 +86,9 @@ Site text, `resume-public.md` and `resume.pdf` brought in line with the current 
 - "About 118 credits transferred" removed; Mechanics of Materials, Excel class and survey equipment added to the resume.
 
 Still no GPAs on this site.
+
+## Update 2026-12-29
+
+Small-engine entry brought in line with the current resumes on the site, in `resume-public.md` and in `resume.pdf`: started summer 2021 (was 2022), and the line now says he picks up, repairs and resells broken lawnmowers ("parts sourcing and customer communication" removed).
+
+Also added a project card for the Medellín story map (Urban Studies class, Fall 2026), linking to https://arcg.is/azOmC3.
